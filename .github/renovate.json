@@ -16,7 +16,7 @@
     "automerge": true,
     "automergeType": "pr",
     "minimumReleaseAge": "0 days",
-    "platformAutomerge": false,
+    "platformAutomerge": true,
     "enabled": true,
     "schedule": [
       "before 6am on monday"
@@ -75,6 +75,17 @@
         "major"
       ],
       "automerge": false
+    },
+    {
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "automerge": true,
+      "automergeType": "pr",
+      "platformAutomerge": true
     }
   ],
   "minimumReleaseAge": "3 days",
